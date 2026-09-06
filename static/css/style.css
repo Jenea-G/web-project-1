@@ -910,7 +910,8 @@ input[type="checkbox"]:disabled {
     }
 
     .picnic-welcome,
-    .picnic-info {
+    .picnic-info,
+    .unclaimed-items {
         border-radius: 50px;
         padding: 30px;
     }
@@ -948,7 +949,7 @@ input[type="checkbox"]:disabled {
     }
 
     .item-cell {
-        padding: 6px 8px;
+        padding: 4px 8px;
         font-size: 14px;
     }
 
@@ -968,11 +969,32 @@ input[type="checkbox"]:disabled {
         margin-bottom: 20px;
     }
 
+    .div-btn {
+        gap: 30px;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 8px;
+        min-width: 150px;
+    }
+
+    .btn-small {
+        margin-bottom: 10px;
+    }
+
     .form-grid {
         display: grid;
-        grid-template-columns: repeat(1, 350px);
-        grid-gap: 40px;
+        grid-template-columns: repeat(1, 1fr);
         justify-content: center;
+    }
+
+    .form-grid.picnic-form {
+        grid-gap: 10px;
+    }
+
+    .form-actions {
+        justify-content: space-around;
     }
 
     .form-grid .div-special {
@@ -991,12 +1013,24 @@ input[type="checkbox"]:disabled {
         flex-direction: column;
     }
 
+    .picnic-welcome,
+    .picnic-info,
+    .unclaimed-items {
+        border-radius: 40px;
+        padding: 20px;
+    }
+
     .picnic-welcome {
         border: none;
     }
 
     .picnic-tabs {
         transform: translate(60px, -50%);
+    }
+
+    .picnic-participants,
+    .picnic-details {
+        padding: 10px;
     }
 
     .unclaimed-items {

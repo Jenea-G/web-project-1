@@ -180,8 +180,8 @@
 
                             {% else %}
                             <p class="waiting waiting-desktop">Waiting for a hero <span class="p-special">👀</span></p>
-                            <p class="waiting waiting-mobile">Waiting&thinsp;.&thinsp;.&thinsp;.&thinsp;<span
-                                    class="p-special">👀</span></p>
+                            <p class="waiting waiting-mobile"><span
+                                    class="p-special">👀</span>&thinsp;.&thinsp;.&thinsp;.&thinsp;</p>
 
                             {% endif %}
 
@@ -209,7 +209,7 @@
                             {% else %}
 
                             <form action="{{ url_for('item_bp.grab_item', item_id=item.id) }}" method="POST">
-                                <button type="submit" class="grab">Grab <img src="/static/images/grab.svg" alt="">
+                                <button type="submit" class="grab"><img src="/static/images/grab.svg" alt="">
                                 </button>
                             </form>
                             {% endif %}
