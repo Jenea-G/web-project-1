@@ -80,7 +80,7 @@ deletePicnicBtns.forEach((deletePicnicBtn) => {
     cancelAncor.classList.add("picnic-action");
     cancelAncor.textContent = "Cancel";
 
-    actions.classList.add("picnic-card-actions", "container");
+    actions.classList.add("picnic-card-actions");
     actions.appendChild(cancelAncor);
     actions.appendChild(confirmForm);
 

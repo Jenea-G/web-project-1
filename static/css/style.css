@@ -45,6 +45,8 @@ section {
 
 .feedback {
     position: absolute;
+    width: fit-content;
+    max-width: 90%;
     z-index: 100;
     background-color: var(--background);
     top: 70px;
@@ -56,6 +58,11 @@ section {
 
 .feedback p {
     margin: 0 20px;
+}
+
+.feedback .picnic-card-actions {
+    margin: 20px 20px 0;
+    max-width: 85%;
 }
 
 header {
