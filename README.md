@@ -2,6 +2,8 @@
 
 Complete dynamic website based on a simulated [Client quote](documents/client_quote.md)
 
+[Live website](https://picnicapp-o5mt.onrender.com/)
+
 ## Project management and design links
 
 - [Trello board](https://trello.com/b/vrBD7pIS/web-project-1)
@@ -126,7 +128,13 @@ web-project-1/
 - Flask-SQLAlchemy – database integration and ORM.
 - Flask-Login – user authentication and session management.
 - Jinja – server-side HTML templating.
-- SQLite – development database.
+- SQLite – local development database.
+- PostgreSQL – database used for the deployed application.
+
+### Deployment and development tools
+
+- Render – application and PostgreSQL database hosting.
+- Git/GitHub – version control and deployment source.
 
 ### Frontend
 
@@ -139,7 +147,6 @@ web-project-1/
 - Figma – wireframes and interface design.
 - FigJam – database/model relationship planning.
 - Trello – project planning and task management.
-- Git/GitHub – version control and repository management.
 
 ## Endpoints
 
@@ -157,6 +164,13 @@ web-project-1/
 12. claim / unclaim item functionality
 13. edit / delete item functionality
 14. delete picnic
+
+## Deployment
+
+The application is deployed using Render.
+
+The deployed application uses a PostgreSQL database instead of the SQLite database used during local development.
+The database connection is configured through an environment variable, allowing the application to use the appropriate database depending on the environment without storing database credentials in the repository.
 
 ## Installation and Setup
 
@@ -219,11 +233,12 @@ The `requirements.txt` file was generated using `pip freeze > requirements.txt` 
 
 To test the full functionality of the application, I recommend registering a user, creating a picnic, adding and claiming items, inviting guests, and joining the picnic as a guest.
 
-You can then test the guest functionality by returning to the picnic using the invitation code and guest PIN, and trying to add, claim, and drop items.
+You can then test the guest functionality by returning to the picnic using the invitation code and guest PIN, and trying to add, edit, claim, and drop items.
 
 ## Known Limitations and Out of Scope
 
-- SQLite is used for development and is not intended as the final database solution for a production deployment.
+- The deployed PostgreSQL database is currently provided for a limited period of 30 days and is expected to expire on October 5, 2026. As a result, the deployed application may no longer retain its database data after this date.
+- SQLite is used for local development, while PostgreSQL is used for the deployed application.
 - Account recovery and administration functionality is limited, as features such as password recovery, email notifications, and advanced user management were outside the scope of this project.
 - JavaScript is currently used mainly for progressive enhancement and interface interactions rather than replacing the server-side application architecture.
 - Further testing and code refactoring may be required before production use.
@@ -240,3 +255,5 @@ For further development of the application, I would consider adding the followin
 - Adding a search function for items.
 - Allowing items to be sorted by claimant name.
 - Adding a poll for participants to suggest and vote on alternative picnic dates.
+- Improving account recovery and administration functionality.
+- Setting up a permanent production database for long-term deployment.
