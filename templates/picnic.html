@@ -108,6 +108,7 @@
         </div>
 
         <!-- Unclaimed items section -->
+        {% if picnic.items | selectattr("is_claimed", "equalto", false) | list %}
         <div class="unclaimed-items">
             <h2 class="unclaimed">Still Up for Grabs</h2>
 
@@ -121,12 +122,11 @@
                         <button type="submit"><img src="/static/images/grab-accent.svg" alt=""></button>
                     </form>
                 </div>
-                {% else %}
-                <p>All items have been claimed!</p>
                 {% endfor %}
             </div>
 
         </div>
+        {% endif %}
 
         <!-- Categories -->
         <div class="categories-grid">
